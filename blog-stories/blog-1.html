@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How AI Helped Me Through My College Journey</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #333;
+      line-height: 1.8;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      background: #ffffff;
+      padding: 80px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      color: #203a43;
+      margin-bottom: 10px;
+      font-family: Georgia, "Times New Roman", Times, serif;
+    }
+
+    section {
+      margin-bottom: 40px;
+      padding: 25px;
+      background: #f9f9f9;
+      border-left: 5px solid #2c5364;
+      border-radius: 8px;
+    }
+
+    section h2 {
+      color: #203a43;
+      margin-bottom: 15px;
+      font-size: 1.5rem;
+    }
+
+    section h3 {
+      color: #2c5364;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    p {
+      text-align: justify;
+      margin-bottom: 15px;
+      font-family: Tahoma, Geneva, sans-serif;
+    }
+
+    hr {
+      border: none;
+      height: 1px;
+      background: #ddd;
+      margin: 30px 0;
+    }
+
+    .author {
+      text-align: center;
+      font-weight: 600;
+      margin-top: 30px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #777;
+      font-size: 0.85rem;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background: #2c5364;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #203a43;
+    }
+
+    /* AI image styling */
+    .ai-img {
+      width: 380px;
+      height: 300px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      float: right;
+      margin-left: 20px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(11,22,60,0.12);
+    }
+
+    @media (max-width: 900px) {
+      .ai-img {
+        width: 48%;
+        height: 220px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .ai-img {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+        margin-bottom: 18px;
+      }
+    }
+
+    /* AI Tutor image styling */
+    .ai-tutor-img {
+      width: 360px;
+      height: 300px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      float: left;
+      margin-right: 20px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(11,22,60,0.12);
+    }
+
+    @media (max-width: 900px) {
+      .ai-tutor-img {
+        width: 48%;
+        height: 220px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .ai-tutor-img {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        margin-bottom: 18px;
+      }
+    }
+
+    /* Fear vs Advantage image styling */
+    .fear-advantage-img {
+      width: 220px;
+      height: 180px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      float: right;
+      margin-left: 20px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(11,22,60,0.12);
+    }
+
+    @media (max-width: 900px) {
+      .fear-advantage-img {
+        width: 35%;
+        height: 150px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .fear-advantage-img {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+        margin-bottom: 18px;
+      }
+    }
+
+    /* Conclusion image styling */
+    .conclusion-img {
+      width: 380px;
+      height: 300px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      float: left;
+      margin-right: 20px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(11,22,60,0.12);
+    }
+
+    @media (max-width: 900px) {
+      .conclusion-img {
+        width: 48%;
+        height: 220px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .conclusion-img {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        margin-bottom: 18px;
+      }
+    }
+
+    /* Conclusion image styling */
+    .conclusion-img {
+      width: 380px;
+      height: 300px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      float: left;
+      margin-right: 20px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(11,22,60,0.12);
+    }
+
+    @media (max-width: 900px) {
+      .conclusion-img {
+        width: 48%;
+        height: 220px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .conclusion-img {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        margin-bottom: 18px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      .container {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1>How AI Helped Me Through My College Journey</h1>
+    </header>
+
+    <hr>
+
+    <section id="introduction">
+      <h2>HOW AI HELPED ME</h2>
+      <img class="ai-img" src="../assets/images/AI.jpg" alt="AI chip technology">
+      <p>
+        Honestly speaking, AI changed the game big time for me as an IT student because it completely transformed how I approach learning and problem-solving. 
+        Dati, akala ko AI is purely sci-fi and pang movie lang—robots, advanced machines, and ideas that felt too far from real life. But now, it has become part of my daily academic routine.
+         Ginagamit ko na ito for writing, debugging programs, doing research, and even brainstorming ideas whenever I feel stuck or overwhelmed with schoolwork. 
+         Nakaka-amaze siya dahil sobrang helpful and time-saving, pero at the same time nakakatakot dahil napapaisip ako kung minsan kung nagiging too dependent na ba ako sa paggamit ng AI instead of relying on my own skills.
+      </p>
+    </section>
+
+    <section id="body">
+      <h3>AI AS MY TUTOR</h3>
+      <img class="ai-tutor-img" src="../assets/images/AI TUTOR.jpg" alt="AI tutor technology">
+      <p>
+        Dahil ngayong isa na akong IT student, AI helped me a lot—it became my tutor. It helps me understand difficult programming concepts or yung mga tinuturo ng mga prof na hindi ko agad nage-gets. 
+        Kapag may hindi ako maintindihan sa code or logic, I always ask AI, and it explains everything to me using sample programs and step-by-step guides. 
+        Oo, hindi siya laging on point, pero it serves as a starter guide that gives me direction para mas maintindihan ang lessons ng mga professor ko. 
+        Dahil dito, mas nagiging confident ako mag-aral at mas naiintindihan ko na ang mga topic na dati ay nahihirapan ako.
+      </p>
+
+      <h3>SCHOOL AND DAILY LIFE WORKS</h3>
+      <p>
+        AI tools help organize my life by making tasks faster and more efficient. Platforms like Canva use AI to help me create layouts and presentations for projects. 
+        Google Drive provides storage and gives suggestions that improve my documents and presentations. Even on social media, AI is everywhere—YouTube recommends tutorials, 
+        TikTok shares productivity tips, and Instagram entertains me with memes and trends based on my interests. Messaging apps like Messenger also use AI to filter spam and unwanted messages, 
+        making communication safer and more convenient.
+      </p>
+
+      <h3>Fear vs Advantage</h3>
+      <img class="fear-advantage-img" src="../assets/images/fear and advantage.jpg" alt="Fear vs Advantage">
+      <p>
+        Pero may patuloy na debate na nagsasabing magiging tamad daw ang students dahil sa sobrang pagdepende sa AI. Para sa akin, nakadepende pa rin ito sa tamang paggamit. 
+        AI can be a learning tool that explains difficult concepts, or a shortcut that kills effort when abused. AI can speed up tasks, but it cannot replace critical thinking, 
+        logical reasoning, and problem-solving skills lalo na para sa IT students. In my experience, mas natuto pa nga akong mag-debug dahil ine-explain ng AI ang errors in simple language instead of just giving answers.
+      </p>
+    </section>
+
+    <section id="conclusion">
+      <img class="conclusion-img" src="../assets/images/conclusion ai.jpg" alt="Future tech and AI">
+      <p><h2>Growth, Adaptation, and the Future of Technology</h2>
+        Sa huli, malinaw sa akin na ang AI ay hindi kaaway kundi isang powerful tool na puwedeng makatulong sa pag-aaral at pag-develop ng skills. 
+        Ang mahalaga ay gamitin ito bilang suporta at hindi pamalit sa sariling effort. Through AI, I learned to adapt, think critically, 
+        and solve problems more effectively while still valuing my own skills and creativity. Bilang future tech professional, mahalaga na maging open-minded 
+        sa AI at handang gamitin ito sa mas advanced na paraan sa hinahapad.
+      </p>
+      <div style="clear: both;"></div>
+    </section>
+
+    <hr>
+
+    <div class="author">
+      <p><strong>ANDRADA, TROY WINTER T.</strong><br>ITAD</p>
+    </div>
+
+    <a href="../index.html" class="back-btn">← Back to Home</a>
+
+    <footer>
+      <small>Created by TROY WINTER ANDRADA — 2026</small>
+    </footer>
+
+  </div>
+</body>
+</html>
